@@ -1,7 +1,6 @@
-## Hi there 👋
+<img width="1128" height="480" alt="WelcomeScreen" src="https://github.com/user-attachments/assets/5a43e000-c377-45a2-b94b-1650e6bcd930" />
 
-<!--
-**silentkeyboard1/silentkeyboard1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 Here are some ideas to get you started:
 
