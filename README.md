@@ -12,8 +12,6 @@
   <img src="docs/WelcomeScreen.gif" alt="WelcomeScreen" width="100%" />
 </p>
 
----
-
 ### 🔎 Open to work
 I'm currently looking for a job as a **Frontend Developer**.  
 Want to get in touch? Visit my website 👉 **[silasdigital.dev](https://silasdigital.dev)**
